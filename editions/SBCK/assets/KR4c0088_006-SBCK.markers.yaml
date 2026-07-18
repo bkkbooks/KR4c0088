@@ -68,6 +68,7 @@ markers:
   - {type: line-break, offset: 20, content: '', id: KR4c0088_SBCK_006-1b03}
   - {type: indent, offset: 20, content: 　　　, id: KR4c0088_SBCK_006-bkkind11}
   - {type: punctuation, offset: 22, content: (, id: KR4c0088_SBCK_006-bkkpn1}
+  - {type: voice, offset: 22, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 24, content: ), id: KR4c0088_SBCK_006-bkkpn2}
   - {type: 'kr:newline', offset: 24, content: '
 
@@ -75,6 +76,7 @@ markers:
   - {type: line-break, offset: 24, content: '', id: KR4c0088_SBCK_006-1b04}
   - {type: indent, offset: 24, content: 　　　, id: KR4c0088_SBCK_006-bkkind12}
   - {type: punctuation, offset: 26, content: (, id: KR4c0088_SBCK_006-bkkpn3}
+  - {type: voice, offset: 26, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 28, content: ), id: KR4c0088_SBCK_006-bkkpn4}
   - {type: 'kr:newline', offset: 28, content: '
 
@@ -430,6 +432,7 @@ markers:
   - {type: line-break, offset: 1030, content: '', id: KR4c0088_SBCK_006-5a06}
   - {type: indent, offset: 1030, content: 　　　　, id: KR4c0088_SBCK_006-bkkind77}
   - {type: punctuation, offset: 1032, content: (, id: KR4c0088_SBCK_006-bkkpn5}
+  - {type: voice, offset: 1032, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 1034, content: ), id: KR4c0088_SBCK_006-bkkpn6}
   - {type: 'kr:newline', offset: 1034, content: '
 
@@ -554,6 +557,7 @@ markers:
   - {type: line-break, offset: 1425, content: '', id: KR4c0088_SBCK_006-6b01}
   - {type: indent, offset: 1425, content: 　　　　, id: KR4c0088_SBCK_006-bkkind99}
   - {type: punctuation, offset: 1427, content: (, id: KR4c0088_SBCK_006-bkkpn7}
+  - {type: voice, offset: 1427, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 1429, content: ), id: KR4c0088_SBCK_006-bkkpn8}
   - {type: 'kr:newline', offset: 1429, content: '
 
@@ -671,4 +675,4 @@ markers:
 
       ', id: KR4c0088_SBCK_006-bkkkrnewl134}
   back: []
-hash: sha256:dba739895ebd3980c8155143bb8247bd67f2bf22335387f5c69060cac30636f1
+hash: sha256:09a0979081e08f34ab167b48c1efde5c019824da633b95c823710fa4520f0faf

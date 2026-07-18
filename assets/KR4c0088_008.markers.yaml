@@ -722,6 +722,7 @@ markers:
   - {type: substitution, offset: 1741, original: 岳, replacement: 嶽, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20630}}
   - {type: punctuation, offset: 1742, content: (, id: KR4c0088_krp_008-bkkpn1}
   - {type: variant, offset: 1742, length: 0, content: '', WYG: 岳}
+  - {type: voice, offset: 1742, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 1743, content: /, id: KR4c0088_krp_008-bkkpn2}
   - {type: variant, offset: 1743, length: 1, content: 岳, WYG: ''}
   - {type: substitution, offset: 1743, original: 岳, replacement: 嶽, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20630}}
@@ -1480,4 +1481,4 @@ markers:
   - {type: variant, offset: 3753, length: 0, content: '', WYG: 文藪巻八}
   - {type: page-break, offset: 3753, content: '', id: KR4c0088_WYG_008-13b, image: WYG1083/WYG1083-0209d.png}
   back: []
-hash: sha256:3328584d95cfbd679120d178dc0f18f847f07a89cf13beafb4e7cf5421b68e67
+hash: sha256:8459831c83382ff856bc58868b490070759973820fcc6f7fdf405012c4bf916b

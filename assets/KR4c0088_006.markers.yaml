@@ -81,6 +81,7 @@ markers:
   - {type: indent, offset: 20, content: 　　　, id: KR4c0088_krp_006-bkkind11}
   - {type: substitution, offset: 21, original: 箴, replacement: 針, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20164}}
   - {type: punctuation, offset: 22, content: (, id: KR4c0088_krp_006-bkkpn1}
+  - {type: voice, offset: 22, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 24, content: ), id: KR4c0088_krp_006-bkkpn2}
   - {type: 'kr:newline', offset: 24, content: '
 
@@ -90,6 +91,7 @@ markers:
   - {type: page-break, offset: 24, content: '', id: KR4c0088_WYG_006-1b, image: WYG1083/WYG1083-0192d.png}
   - {type: substitution, offset: 25, original: 箴, replacement: 針, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20164}}
   - {type: punctuation, offset: 26, content: (, id: KR4c0088_krp_006-bkkpn3}
+  - {type: voice, offset: 26, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 28, content: ), id: KR4c0088_krp_006-bkkpn4}
   - {type: 'kr:newline', offset: 28, content: '
 
@@ -515,6 +517,7 @@ markers:
   - {type: indent, offset: 1030, content: 　　　　, id: KR4c0088_krp_006-bkkind77}
   - {type: substitution, offset: 1031, original: 箴, replacement: 針, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20164}}
   - {type: punctuation, offset: 1032, content: (, id: KR4c0088_krp_006-bkkpn5}
+  - {type: voice, offset: 1032, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 1034, content: ), id: KR4c0088_krp_006-bkkpn6}
   - {type: 'kr:newline', offset: 1034, content: '
 
@@ -684,6 +687,7 @@ markers:
   - {type: indent, offset: 1425, content: 　　　　, id: KR4c0088_krp_006-bkkind99}
   - {type: substitution, offset: 1426, original: 箴, replacement: 針, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20164}}
   - {type: punctuation, offset: 1427, content: (, id: KR4c0088_krp_006-bkkpn7}
+  - {type: voice, offset: 1427, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 1429, content: ), id: KR4c0088_krp_006-bkkpn8}
   - {type: 'kr:newline', offset: 1429, content: '
 
@@ -839,4 +843,4 @@ markers:
 
       ', id: KR4c0088_krp_006-bkkkrnewl134}
   back: []
-hash: sha256:4eb248e3d0d807af2ae60eb392fb378c721bc80fe2bebd900ed6f746e023abdc
+hash: sha256:2c3f7e93ca41bf0cd6a7f8833589ae0d5c3c3cdff3820fbb0032f1e3bab8e304

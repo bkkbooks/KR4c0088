@@ -34,17 +34,17 @@ assets:
   - {seq: 9, filename: KR4c0088_009.yaml, hash: 'sha256:fce9e916a95117e53d3ba7fdc285c63ca636c13ebd15ac40bfd31c695af1dc06'}
   - {seq: 10, filename: KR4c0088_010.yaml, hash: 'sha256:9c4d0b3b8611fd366112d4a7570a97b0ff650ce1e475d2870f189cd62017a4b5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4c0088_000.markers.yaml, hash: 'sha256:e5d1511a2127d7d62e2df32990e21162caf68e0faf2fae7311ee3c25a6ef1e55'}
-  - {seq: 1, role: markers, filename: assets/KR4c0088_001.markers.yaml, hash: 'sha256:a05fd5b6cbd2b6e2dd687087e1ea59e7dda8ec444438c97ad4f1fa18dc811d39'}
-  - {seq: 2, role: markers, filename: assets/KR4c0088_002.markers.yaml, hash: 'sha256:e8fefb70123326a2ea88383fc92c40260a1561689124d6cecd2fe615b2d84d5f'}
-  - {seq: 3, role: markers, filename: assets/KR4c0088_003.markers.yaml, hash: 'sha256:48449870026f2fdfe5f9e5dec9dba482831aab8c3692488a892b288ed11c9c62'}
-  - {seq: 4, role: markers, filename: assets/KR4c0088_004.markers.yaml, hash: 'sha256:22ced00b619555701c0d916c9aba0873b0a058ce283a089b9a374eaebc87d366'}
-  - {seq: 5, role: markers, filename: assets/KR4c0088_005.markers.yaml, hash: 'sha256:ebd832d3b5f803ccd88da90c3796edbd6b934bf79df014541f86794592724317'}
-  - {seq: 6, role: markers, filename: assets/KR4c0088_006.markers.yaml, hash: 'sha256:4eb248e3d0d807af2ae60eb392fb378c721bc80fe2bebd900ed6f746e023abdc'}
-  - {seq: 7, role: markers, filename: assets/KR4c0088_007.markers.yaml, hash: 'sha256:c5482003aa07296a14e65a682a8714d337981b2957618cf09f83001e033a17e4'}
-  - {seq: 8, role: markers, filename: assets/KR4c0088_008.markers.yaml, hash: 'sha256:3328584d95cfbd679120d178dc0f18f847f07a89cf13beafb4e7cf5421b68e67'}
-  - {seq: 9, role: markers, filename: assets/KR4c0088_009.markers.yaml, hash: 'sha256:6d0da9522ab1b995cea3f589e5b5ca8d83d8850758ad0daf4cb85922a3ac3118'}
-  - {seq: 10, role: markers, filename: assets/KR4c0088_010.markers.yaml, hash: 'sha256:fd9c5e2b52e59d20265290cee4f37dcecfb490b11f9026da2bb039126cd40b17'}
+  - {seq: 0, role: markers, filename: assets/KR4c0088_000.markers.yaml, hash: 'sha256:58e854decedf770dc2ac3eff52c6a2319791797013e9b14d33cedbf0a0325bf7'}
+  - {seq: 1, role: markers, filename: assets/KR4c0088_001.markers.yaml, hash: 'sha256:9c3bc07bd5d097f424b7f3df9216810646b9ec07aceacb21677c6210289fecf3'}
+  - {seq: 2, role: markers, filename: assets/KR4c0088_002.markers.yaml, hash: 'sha256:89b7fd817168bea83590b495c796958ee6056685c2869ca5b99e5de3bc7ed2b9'}
+  - {seq: 3, role: markers, filename: assets/KR4c0088_003.markers.yaml, hash: 'sha256:8420c26434853ad8c1a607e276a91fa3a123a286b13f55f2cbb4f852a2345010'}
+  - {seq: 4, role: markers, filename: assets/KR4c0088_004.markers.yaml, hash: 'sha256:c408a140733aad62fa43eb882d1cca54d72fdc848c2d4862adb57ea4847fb5f8'}
+  - {seq: 5, role: markers, filename: assets/KR4c0088_005.markers.yaml, hash: 'sha256:06301af2a45794884fed10c2bb2cfe4b5d8672493a6c9a02c4e0513dc11540c1'}
+  - {seq: 6, role: markers, filename: assets/KR4c0088_006.markers.yaml, hash: 'sha256:2c3f7e93ca41bf0cd6a7f8833589ae0d5c3c3cdff3820fbb0032f1e3bab8e304'}
+  - {seq: 7, role: markers, filename: assets/KR4c0088_007.markers.yaml, hash: 'sha256:c5ea23794d26bd71f87068591ba31b9ac7fe552f95333b08fc1dee3f3c9048b5'}
+  - {seq: 8, role: markers, filename: assets/KR4c0088_008.markers.yaml, hash: 'sha256:8459831c83382ff856bc58868b490070759973820fcc6f7fdf405012c4bf916b'}
+  - {seq: 9, role: markers, filename: assets/KR4c0088_009.markers.yaml, hash: 'sha256:7c9e0815a8849a113103d2e565ab626ffb11e32da39e37e00c97ed3956ca1d73'}
+  - {seq: 10, role: markers, filename: assets/KR4c0088_010.markers.yaml, hash: 'sha256:8c0d8721dada97b7fd8aa57b2bba51d00835e41c37067eac383fc829c9d24557'}
 table_of_contents:
 - ref:
     seq: 0
@@ -156,7 +156,7 @@ table_of_contents:
   label: juan 010
   type: section
   level: 1
-hash: sha256:93e15aae1808e0d63480c923d0bfde6e97559e08204a04f7b510a09240847745
+hash: sha256:2842647efe75e0e8063eb0230de17d78c1502e7eb5787839eb08af9e33f73d96
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
